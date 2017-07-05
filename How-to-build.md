@@ -4,8 +4,10 @@
 * Tycho: do not need separate installation, will be fetched by Maven during the build automattically, see https://eclipse.org/tycho/
 
 ## Get eclox plugin sources
-* Clone eclox from `https://github.com/anb0s/eclox.git` to new directory `eclox`
-* switch to `master` branch
+* clone eclox
+  * from `https://github.com/anb0s/eclox.git` to new directory `eclox` OR
+  * fork the project at GitHub and clone your forked repository
+* switch to `master` branch and create new branch for your fix
 * Import all projects to Eclipse and add them to new "Working Set" **eclox**
   * **eclox**: root project, needed only for readme, headless build with travis etc.
   * **eclox.branding**: branding project
@@ -23,12 +25,6 @@
   * **eclox.root**: the eclox build-root for doxygen binaries
   * **eclox.site**: the eclox update site
   * **eclox.ui**: the eclox UI code
-
-## Get eclox web-site (gh-pages)
-* Clone eclox from `https://github.com/anb0s/eclox.git` to new directory `eclox-gh-pages`
-* switch to `gh-pages` branch
-* Import the project to Eclipse and add it to "Wortking Set" **eclox**
-  * **eclox-gh-pages**: root project, needed for web- and update-site
 
 ## Running and debugging in Eclipse
 * select target platform you want to test eclox against:
@@ -48,10 +44,8 @@
     * directory `target\repository` OR
     * zip file e.g. `target\org.gna.eclox.site-0.12.0-SNAPSHOT.zip` OR
     * last version from `updates\testing`
-  * deploy
-    * synchronize the directory `updates\testing` to project **eclox-gh-pages** directory `testing`
-    * commit and push project **Eclox-gh-pages** to GitHub and check the new version from site `http://anb0s.github.io/eclox/testing`
 
+## For Maintainers
 ## Building eclox plugin with update site for releasing
   * go to project **eclox.root**
   * build
@@ -61,7 +55,17 @@
     * directory `target\repository` OR
     * zip file e.g. `target\org.gna.eclox.site-0.12.0-SNAPSHOT.zip` OR
     * last version from directory `updates\release`
-  * deploy
+### Get eclox web-site (gh-pages)
+* clone eclox from
+  * `https://github.com/anb0s/eclox.git` OR
+  * your forked repository to new directory `eclox-gh-pages`
+* switch to `gh-pages` branch
+* Import the project to Eclipse and add it to "Wortking Set" **eclox**
+  * **eclox-gh-pages**: root project, needed for web- and update-site
+### Deploy new versions
+* for testing
+    * synchronize the directory `updates\testing` to project **eclox-gh-pages** directory `testing`
+    * commit and push project **eclox-gh-pages** to GitHub and check the new version from site `http://anb0s.github.io/eclox/testing`
+* for releasing
     * synchronize the directory `updates\release` to project **eclox-gh-pages** directory `release`
     * commit and push project **eclox-gh-pages** to GitHub and check the new version from site `http://anb0s.github.io/eclox`
-
