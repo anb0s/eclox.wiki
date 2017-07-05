@@ -45,6 +45,11 @@
     * zip file e.g. `target\org.gna.eclox.site-0.12.0-SNAPSHOT.zip` OR
     * last version from `updates\testing`
 
+## Contributing to main project
+  * push your branch to your forked repository
+  * create a pull request for the pushed branch
+  * write clear commit comments and describe your pull request (e.g. what was fixed and contributed, reference the issue number etc.)
+
 ## For Maintainers
 ## Building eclox plugin with update site for releasing
   * go to project **eclox.root**
